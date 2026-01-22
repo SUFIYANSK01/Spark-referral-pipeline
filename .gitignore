@@ -1,0 +1,7 @@
+output/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.env
+spark-3.4.3-bin-hadoop3.tgz
